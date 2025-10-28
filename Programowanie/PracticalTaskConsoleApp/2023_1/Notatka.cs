@@ -9,7 +9,7 @@
     *tytul - pole chronione przechowywujące tytuł notatki, pole jest typu string
     *tresc - pole chronione przechowywujące treść notatki, pole jest typu string
     *licznikNotatek - pole statyczne prywatne przechowujące licznik utworzonych notatek, pole jest typu int
-    autor: Dawid Strzelecki
+    autor: Jakub Stylec
     ***********************************************/
 
     internal class Notatka

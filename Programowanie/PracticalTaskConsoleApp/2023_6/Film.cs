@@ -12,7 +12,7 @@
     *PobierzLiczbeWypozycen - metoda zwraca liczbę wypożyczeń filmu jako int
     *DodajWypozyczenie - metoda nic nie zwraca (void), inkrementuje liczbę wypożyczeń filmu o 1
     informacje: Klasa reprezentuje film w systemie wypożyczalni filmów
-    autor: Dawid Strzelecki
+    autor: Jakub Stylec
     *****************************************************/
 
     internal class Film

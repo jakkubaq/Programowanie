@@ -7,7 +7,7 @@
         opis funkcji: Oblicza największy wspólny dzielnik (NWD) dwóch liczb całkowitych dodatnich metodą Euklidesa.
         parametry: a - pierwsza liczba całkowita dodatnia (int), b - druga liczba całkowita dodatnia (int)
         zwracany typ i opis: int - największy wspólny dzielnik (NWD) dwóch liczb całkowitych dodatnich
-        autor: Dawid Strzelecki
+        autor: Jakub Stylec
         ***********************************************/
 
         public int AlgorytmEuklidesa(int a, int b)
